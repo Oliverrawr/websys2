@@ -1,0 +1,169 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: whitesmoke;
+  color: dimgray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-card {
+  width: 100%;
+  max-width: 360px;
+  background-color: white;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px gainsboro;
+  overflow: hidden;
+  text-align: center;
+}
+
+.card-banner {
+  position: relative;
+  height: 145px;
+  background-color: royalblue;
+  display: flex;
+  justify-content: center;
+}
+
+.avatar-frame {
+  position: absolute;
+  bottom: -42px;
+  margin: 0;
+  width: 148px;
+  height: 148px;
+  padding: 3px;
+  background-color: white;
+  border: 3px solid royalblue;
+  border-radius: 50%;
+}
+
+.avatar-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+.card-body {
+  padding: 56px 28px 20px;
+}
+
+.card-body h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: black;
+}
+
+.role {
+  margin: 6px 0 18px;
+  font-size: 15px;
+  color: dimgray;
+}
+
+.social-nav {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.social-link {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-link:hover {
+  opacity: 0.85;
+}
+
+.facebook { background-color: white; 
+  width: 34px; 
+   height: 34px;}
+.twitter { background-color: deepskyblue; }
+.instagram { background-color: deeppink; 
+  }
+.youtube { background-color: red; 
+ }
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.btn-action {
+  padding: 10px 26px;
+  font-size: 15px;
+  font-weight: bold;
+  font-family: inherit;
+  color: white;
+  background-color: royalblue;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btn-action:hover {
+  background-color: mediumblue;
+}
+
+.card-footer {
+  padding: 8px 24px 26px;
+}
+
+.stats {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.stats li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 18px;
+  font-size: 15px;
+  color: dimgray;
+}
+
+.stats li:not(:last-child) {
+  border-right: 1px solid lightgray;
+}
+
+.twitter-icon { background-color: deepskyblue;
+  border-radius: 20%; 
+  width: 34px; 
+   height: 34px;
+    scale:60% }
+
+.instagram-icon { background-color: deeppink; 
+
+  width: 34px; 
+   height: 34px; 
+   scale: 70%;}
+
+  .youtube-icon { background-color: red; 
+
+  width: 34px; 
+   height: 34px; 
+   scale: 70%;}
